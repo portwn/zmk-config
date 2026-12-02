@@ -1,3 +1,5 @@
+if BOARD_PECHATALO
+
 config ZMK_KEYBOARD_NAME
 	default "Pechatalo"
 
@@ -14,24 +16,23 @@ config ZMK_BATTERY_VOLTAGE_DIVIDER
 	default y
 
 config USB_HID_BOOT_PROTOCOL
-    default y
+	default y
 
-if USB
+if USB_DEVICE_STACK
 
 config USB_NRFX
 	default y
 
-config USB_DEVICE_STACK
-	default y
-
-endif
+endif # USB_DEVICE_STACK
 
 if ZMK_BACKLIGHT
 
 config PWM
-    default y
+	default y
 
 config LED_PWM
-    default y
+	default y
 
 endif # ZMK_BACKLIGHT
+
+endif # BOARD_PECHATALO

@@ -1,0 +1,5 @@
+board:
+  name: pechatalo
+  vendor: pechatalo
+  socs:
+    - name: nrf52840
